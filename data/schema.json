@@ -1,0 +1,58 @@
+{
+  "repo": "amazon-best-sellers-gift-products-dataset",
+  "release": "v2026.12",
+  "files": [
+    {
+      "file": "amazon_2024_valentines_best_sellers.parquet",
+      "rows": 218,
+      "bytes": 30361,
+      "columns": [
+        {
+          "column": "title",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "brand",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "description",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "starsBreakdown/3star",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "starsBreakdown/4star",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "starsBreakdown/5star",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "reviewsCount",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "price",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "price/currency",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "price/value",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "categoryPageData/productPosition",
+          "type": "VARCHAR"
+        }
+      ],
+      "sample_rows": 218
+    }
+  ]
+}
